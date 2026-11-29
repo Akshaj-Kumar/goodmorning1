@@ -1,0 +1,44 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * {
+    box-sizing: border-box;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  html,
+  body {
+    margin: 0;
+    padding: 0;
+    min-height: 100vh;
+    background-color: #fbf7f6;
+    color: #241c1e;
+    font-family: 'Space Mono', 'Courier New', monospace;
+    overflow-x: hidden;
+  }
+}
+
+/* Exact repeating checkerboard pink heart pattern background */
+.heart-grid-bg {
+  background-color: #fbf7f6;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120' viewBox='0 0 120 120'%3E%3Cpath d='M30 41 C30 41 19 33 19 25.5 C19 21.5 22.2 18.5 26 18.5 C28.2 18.5 29.5 19.7 30 21 C30.5 19.7 31.8 18.5 34 18.5 C37.8 18.5 41 21.5 41 25.5 C41 33 30 41 30 41 Z' fill='%23ff7aa2' opacity='0.82'/%3E%3Cpath d='M90 41 C90 41 79 33 79 25.5 C79 21.5 82.2 18.5 86 18.5 C88.2 18.5 89.5 19.7 90 21 C90.5 19.7 91.8 18.5 94 18.5 C97.8 18.5 101 21.5 101 25.5 C101 33 90 41 90 41 Z' fill='%23f9b4c9' opacity='0.88'/%3E%3Cpath d='M30 101 C30 101 19 93 19 85.5 C19 81.5 22.2 78.5 26 78.5 C28.2 78.5 29.5 79.7 30 81 C30.5 79.7 31.8 78.5 34 78.5 C37.8 78.5 41 81.5 41 85.5 C41 93 30 101 30 101 Z' fill='%23f9b4c9' opacity='0.88'/%3E%3Cpath d='M90 101 C90 101 79 93 79 85.5 C79 81.5 82.2 78.5 86 78.5 C88.2 78.5 89.5 79.7 90 81 C90.5 79.7 91.8 78.5 94 78.5 C97.8 78.5 101 81.5 101 85.5 C101 93 90 101 90 101 Z' fill='%23ff7aa2' opacity='0.82'/%3E%3C/svg%3E");
+  background-size: 112px 112px;
+  background-repeat: repeat;
+}
+
+.meme-text-shadow {
+  text-shadow:
+    0 1px 4px rgba(0, 0, 0, 0.72),
+    0 0 10px rgba(0, 0, 0, 0.45);
+}
+
+.meme-text-outline {
+  text-shadow:
+    -1px -1px 0 rgba(0, 0, 0, 0.75),
+    1px -1px 0 rgba(0, 0, 0, 0.75),
+    -1px 1px 0 rgba(0, 0, 0, 0.75),
+    1px 1px 0 rgba(0, 0, 0, 0.75),
+    0 2px 6px rgba(0, 0, 0, 0.55);
+}
