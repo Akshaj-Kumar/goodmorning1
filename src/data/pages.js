@@ -113,7 +113,7 @@ export const PAGES = [
     image: '/images/page11.jpg',
     fallback: makeCuteFallback('🐧', '#eef5f9'),
     alt: 'Fluffy baby penguin with wings spread wide',
-    overlayText: 'i love you this much',
+    overlayText: 'i love you so much',
     overlayPosition: 'center',
     overlayClass:
       'font-cute text-[17px] sm:text-[19px] font-bold text-white meme-text-outline',
